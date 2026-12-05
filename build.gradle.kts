@@ -2,6 +2,12 @@ plugins {
     kotlin("jvm") version "2.5.0"
 }
 
+kotlin {
+    compilerOptions {
+        freeCompilerArgs.add("-Xfull-value-classes")
+    }
+}
+
 sourceSets {
     main {
         kotlin.srcDir("kotlin/main")
